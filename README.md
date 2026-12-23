@@ -5,12 +5,26 @@ MedPareto V0.1.0 is a Python research toolkit for statistically constrained mode
 The software is intended for research and exploratory evaluation. The medical proof of concept retained the FP32 reference because all INT8 candidates exceeded the permitted latency deterioration. The reference's held-out specificity was 76.50%, below the experimental 80% floor. Clinical readiness has not been established.
 
 ## Install
+### Install from GitHub Release
+
+Download the wheel from the [latest release](https://github.com/AmiraliKordii/MedPareto/releases/latest).
+
+Install the package:
+
+python -m pip install medpareto-0.1.0-py3-none-any.whl
+
+Verify the installation:
+
+python -c "from medpareto.api import evaluate; print('Installation successful')"
+
+
 
 From the repository root in an isolated Python 3.11 or newer environment:
 
 ```bash
 pip install .
 ```
+
 
 ## Quick start
 
