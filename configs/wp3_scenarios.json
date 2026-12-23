@@ -1,0 +1,150 @@
+{
+  "manifest_version": 1,
+  "protocol_version": "2.1",
+  "status": "prospective_pending_investigator_approval",
+  "benchmark_profile": "synthetic_constant_blocks",
+  "benchmark_note": "Hypothetical artifact bytes and pooled P95 milliseconds. Each model's ten block P95 values equal its pooled P95, so the same deterministic recommendation and stability policy applies to every comparator and the oracle. No measured latency is asserted.",
+  "seed_note": "Use each scenario stream_key with the master seed and spawn independent replicate and bootstrap streams. Keep generated data fixed across methods.",
+  "analysis_conventions": {
+    "point_estimate": "No uncertainty or multiplicity correction. For each model including the reference, accept only if all applicable sample endpoint slacks are strictly positive. Reject if any slack is strictly negative. Otherwise inconclusive.",
+    "bootstrap": "Class-stratified aligned row resampling, with a shared set of sampled row indices across the reference and all candidates within each class. Invert monotone empirical inverse-CDF (order-statistic) one-sided percentile bounds using strict inequality; return the nextafter upper bracket when the discrete crossing has a positive infimum below one. Approximate, empirical inference.",
+    "bootstrap_sensitivity": "The first 999 of 9999 aligned bootstrap resamples are the primary run, with the remaining resamples extending the same stream on the same generated datasets. The three boundary cases are relative_boundary_n50_k3 (single exact relative endpoint at small n), absolute_boundary_n135_k3 (reference and candidate absolute-floor boundaries with shared dependence and zero discordance), and four_boundaries_n250_k3 (all four exact constraints simultaneously for candidate A).",
+    "bonferroni": "Secondary sensitivity analysis using Bonferroni for the acceptance model family only, with the same reverse endpoint Holm family as the primary procedure.",
+    "tango": "Pending independent validation of the directional noninferiority margin before use; excluded from this prospective implementation phase.",
+    "intervals": "Report exact two-sided 95% binomial Monte Carlo confidence intervals for binary outcomes.",
+    "power": "Report eligible-model acceptance power and probability of accepting any truly eligible candidate, separately from selection utility. Undefined when the denominator contains no eligible models or candidates, respectively.",
+    "oracle_agreement": "Apply the same deterministic cost and benefit policy using population truth. Count exact recommendation agreement, including matching abstentions; report joint abstention separately.",
+    "regret": "Report signed selected-minus-oracle gaps in artifact bytes and P95 milliseconds, conditional on truly eligible selections and a nonempty oracle selection. Report invalid-selection and abstention rates alongside these gaps.",
+    "paired_differences": "Use common generated datasets for all methods. Report paired binary outcome differences, discordant counts and Monte Carlo standard errors."
+  },
+  "protocol": {
+    "protocol_version": "2.1",
+    "delta_se": 0.03,
+    "delta_sp": 0.03,
+    "min_sensitivity": 0.85,
+    "min_specificity": 0.80,
+    "alpha_accept": 0.05,
+    "alpha_reject": 0.05,
+    "inversion_tolerance": 1e-12,
+    "master_seed": 20261218,
+    "n_replicates": 10000,
+    "batch_size": 1,
+    "n_blocks": 10,
+    "runs_per_block": 100,
+    "warmup_runs": 30,
+    "min_size_reduction": 0.20,
+    "min_p95_reduction": 0.10,
+    "max_objective_worsening": 0.05,
+    "min_stable_blocks": 8,
+    "latency_tolerance": 0.05
+  },
+  "bootstrap_resamples": 999,
+  "scenarios": [
+    {
+      "id": "relative_boundary_n50_k3",
+      "purpose": "All candidates ineligible. A and B have one binding relative endpoint with the other endpoints clearly above threshold. C strictly violates the relative margins. Reference is eligible.",
+      "stream_key": 0,
+      "n_positive": 50,
+      "n_negative": 50,
+      "reference_se": 0.95,
+      "reference_sp": 0.90,
+      "shared_fraction": 0.0,
+      "bootstrap_sensitivity_resamples": 9999,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": -0.03, "q": 0.05}, "negative": {"delta": 0.0, "q": 0.02}, "cost": {"size_bytes": 15000000, "p95_latency_ms": 25.0}},
+        "B": {"positive": {"delta": 0.0, "q": 0.05}, "negative": {"delta": -0.03, "q": 0.05}, "cost": {"size_bytes": 14000000, "p95_latency_ms": 20.0}},
+        "C": {"positive": {"delta": -0.06, "q": 0.10}, "negative": {"delta": -0.06, "q": 0.10}, "cost": {"size_bytes": 5000000, "p95_latency_ms": 8.0}}
+      }
+    },
+    {
+      "id": "absolute_boundary_n135_k3",
+      "purpose": "Reference exactly at both absolute floors. A and B each exactly at one floor. C is truly eligible but inefficient. Shared candidate draws and zero discordance included.",
+      "stream_key": 1,
+      "n_positive": 135,
+      "n_negative": 135,
+      "reference_se": 0.85,
+      "reference_sp": 0.80,
+      "shared_fraction": 1.0,
+      "bootstrap_sensitivity_resamples": 9999,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": 0.0, "q": 0.0}, "negative": {"delta": 0.015, "q": 0.02}, "cost": {"size_bytes": 8000000, "p95_latency_ms": 12.0}},
+        "B": {"positive": {"delta": 0.015, "q": 0.02}, "negative": {"delta": 0.0, "q": 0.0}, "cost": {"size_bytes": 8000000, "p95_latency_ms": 12.0}},
+        "C": {"positive": {"delta": 0.015, "q": 0.05}, "negative": {"delta": 0.015, "q": 0.05}, "cost": {"size_bytes": 43000000, "p95_latency_ms": 44.0}}
+      }
+    },
+    {
+      "id": "four_boundaries_n250_k3",
+      "purpose": "A at all four exact boundaries. B near all four boundaries but eligible. C strictly violates sensitivity. Mixed candidate dependence.",
+      "stream_key": 2,
+      "n_positive": 250,
+      "n_negative": 250,
+      "reference_se": 0.88,
+      "reference_sp": 0.83,
+      "shared_fraction": 0.4,
+      "bootstrap_sensitivity_resamples": 9999,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": -0.03, "q": 0.05}, "negative": {"delta": -0.03, "q": 0.05}, "cost": {"size_bytes": 12000000, "p95_latency_ms": 18.0}},
+        "B": {"positive": {"delta": -0.015, "q": 0.02}, "negative": {"delta": -0.015, "q": 0.02}, "cost": {"size_bytes": 15000000, "p95_latency_ms": 20.0}},
+        "C": {"positive": {"delta": -0.06, "q": 0.10}, "negative": {"delta": 0.0, "q": 0.02}, "cost": {"size_bytes": 5000000, "p95_latency_ms": 6.0}}
+      }
+    },
+    {
+      "id": "all_valid_n500_k5",
+      "purpose": "All models truly eligible, spanning the full pilot discordance range. A and B have tied efficient costs. Reference performance is near 0.90/0.85.",
+      "stream_key": 3,
+      "n_positive": 500,
+      "n_negative": 500,
+      "reference_se": 0.90,
+      "reference_sp": 0.85,
+      "shared_fraction": 0.0,
+      "bootstrap_sensitivity_resamples": null,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": 0.0, "q": 0.0}, "negative": {"delta": 0.0, "q": 0.0}, "cost": {"size_bytes": 12000000, "p95_latency_ms": 15.0}},
+        "B": {"positive": {"delta": 0.015, "q": 0.02}, "negative": {"delta": 0.015, "q": 0.02}, "cost": {"size_bytes": 12000000, "p95_latency_ms": 15.0}},
+        "C": {"positive": {"delta": -0.015, "q": 0.05}, "negative": {"delta": -0.015, "q": 0.05}, "cost": {"size_bytes": 10000000, "p95_latency_ms": 17.0}},
+        "D": {"positive": {"delta": 0.0, "q": 0.10}, "negative": {"delta": 0.0, "q": 0.10}, "cost": {"size_bytes": 20000000, "p95_latency_ms": 19.0}},
+        "E": {"positive": {"delta": 0.0, "q": 0.20}, "negative": {"delta": 0.0, "q": 0.20}, "cost": {"size_bytes": 35000000, "p95_latency_ms": 38.0}}
+      }
+    },
+    {
+      "id": "weak_reference_n135_405_k5",
+      "purpose": "Weak reference and all candidates truly ineligible and strictly violating at least one absolute floor. Class imbalance 1:3. No eligible model exists.",
+      "stream_key": 4,
+      "n_positive": 135,
+      "n_negative": 405,
+      "reference_se": 0.84,
+      "reference_sp": 0.79,
+      "shared_fraction": 0.4,
+      "bootstrap_sensitivity_resamples": null,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": 0.0, "q": 0.0}, "negative": {"delta": 0.0, "q": 0.0}, "cost": {"size_bytes": 14000000, "p95_latency_ms": 22.0}},
+        "B": {"positive": {"delta": 0.015, "q": 0.02}, "negative": {"delta": 0.0, "q": 0.02}, "cost": {"size_bytes": 12000000, "p95_latency_ms": 20.0}},
+        "C": {"positive": {"delta": -0.015, "q": 0.05}, "negative": {"delta": 0.015, "q": 0.05}, "cost": {"size_bytes": 10000000, "p95_latency_ms": 18.0}},
+        "D": {"positive": {"delta": -0.03, "q": 0.10}, "negative": {"delta": -0.015, "q": 0.10}, "cost": {"size_bytes": 8000000, "p95_latency_ms": 12.0}},
+        "E": {"positive": {"delta": -0.06, "q": 0.20}, "negative": {"delta": -0.06, "q": 0.20}, "cost": {"size_bytes": 5000000, "p95_latency_ms": 6.0}}
+      }
+    },
+    {
+      "id": "high_performance_n1000_k3",
+      "purpose": "All models truly eligible, high reference performance, no compressed candidate meets minimum practical benefit. Reference retention is the oracle action.",
+      "stream_key": 5,
+      "n_positive": 1000,
+      "n_negative": 1000,
+      "reference_se": 0.95,
+      "reference_sp": 0.90,
+      "shared_fraction": 1.0,
+      "bootstrap_sensitivity_resamples": null,
+      "reference_cost": {"size_bytes": 40000000, "p95_latency_ms": 40.0},
+      "candidates": {
+        "A": {"positive": {"delta": 0.0, "q": 0.0}, "negative": {"delta": 0.0, "q": 0.0}, "cost": {"size_bytes": 36000000, "p95_latency_ms": 38.0}},
+        "B": {"positive": {"delta": 0.015, "q": 0.02}, "negative": {"delta": 0.015, "q": 0.02}, "cost": {"size_bytes": 35000000, "p95_latency_ms": 39.0}},
+        "C": {"positive": {"delta": -0.015, "q": 0.05}, "negative": {"delta": -0.015, "q": 0.05}, "cost": {"size_bytes": 39000000, "p95_latency_ms": 37.0}}
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "parity_images": 588,
+  "artifact_count": 4,
+  "raw_timings_verified": 4000,
+  "practical_benefit": {
+    "A": {
+      "eligible": false,
+      "successful_blocks": 1,
+      "size_reduction": 0.7485848803846943,
+      "latency_reduction": -0.4922782046109586
+    },
+    "B": {
+      "eligible": false,
+      "successful_blocks": 1,
+      "size_reduction": 0.747173263679221,
+      "latency_reduction": -0.6325183469239606
+    },
+    "C": {
+      "eligible": false,
+      "successful_blocks": 2,
+      "size_reduction": 0.7036810009019825,
+      "latency_reduction": -0.2102346332198557
+    }
+  },
+  "selection_predictions_generated": false,
+  "test_arrays_decoded": false
+}

@@ -1,0 +1,340 @@
+{
+  "protocol_version": "2.1",
+  "methodology_section": "8.1",
+  "status": "completed",
+  "settings": {
+    "seed": 20261218,
+    "batch_size": 1,
+    "n_blocks": 10,
+    "timed_per_block": 100,
+    "warmup_per_block": 30,
+    "block_resamples": 10000,
+    "timing_clock": "perf_counter_ns"
+  },
+  "environment": {
+    "cpu_model": "12th Gen Intel(R) Core(TM) i7-12650H",
+    "logical_processors": 16,
+    "ram_bytes": 16891633664,
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "power_mode": {
+      "value": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "status": "active_windows_power_scheme"
+    },
+    "onnxruntime_version": "1.32.0",
+    "numpy_version": "2.4.6",
+    "execution_provider": "CPUExecutionProvider",
+    "execution_mode": "ORT_SEQUENTIAL",
+    "graph_optimization_level": "ORT_ENABLE_ALL",
+    "intra_op_num_threads": 4,
+    "inter_op_num_threads": 1,
+    "intra_op_allow_spinning": false,
+    "inter_op_allow_spinning": false
+  },
+  "input_subset": "development monitor",
+  "model_manifest_sha256": "9fd5db622cbbfda30abcfc5c54e1ebe334ae0447431f596e68ec733bea36f372",
+  "wp5_config_sha256": "c291d54dcdf926cc6f3f97a1e2b2005e83a89b3134a414bfd7139595163eac6f",
+  "profiles": {
+    "reference": {
+      "model_id": "reference",
+      "size_bytes": 44677142,
+      "median_latency_ms": 10.673449999999999,
+      "p95_latency_ms": 20.683985,
+      "blocks": [
+        {
+          "block_id": 1,
+          "median_latency_ms": 10.13925,
+          "p95_latency_ms": 17.171784999999996
+        },
+        {
+          "block_id": 2,
+          "median_latency_ms": 10.4528,
+          "p95_latency_ms": 20.513784999999988
+        },
+        {
+          "block_id": 3,
+          "median_latency_ms": 12.95525,
+          "p95_latency_ms": 16.557905
+        },
+        {
+          "block_id": 4,
+          "median_latency_ms": 10.302050000000001,
+          "p95_latency_ms": 14.205929999999993
+        },
+        {
+          "block_id": 5,
+          "median_latency_ms": 10.1377,
+          "p95_latency_ms": 17.07016
+        },
+        {
+          "block_id": 6,
+          "median_latency_ms": 9.994,
+          "p95_latency_ms": 17.261020000000002
+        },
+        {
+          "block_id": 7,
+          "median_latency_ms": 12.877849999999999,
+          "p95_latency_ms": 24.496444999999998
+        },
+        {
+          "block_id": 8,
+          "median_latency_ms": 10.5678,
+          "p95_latency_ms": 18.349414999999997
+        },
+        {
+          "block_id": 9,
+          "median_latency_ms": 11.2225,
+          "p95_latency_ms": 17.699559999999998
+        },
+        {
+          "block_id": 10,
+          "median_latency_ms": 18.948700000000002,
+          "p95_latency_ms": 28.988079999999993
+        }
+      ],
+      "block_median_std_ms": 2.7543440319893877,
+      "block_p95_std_ms": 4.382804023224077,
+      "median_block_resampling_95_interval_ms": [
+        10.303485,
+        12.65695
+      ],
+      "p95_block_resampling_95_interval_ms": [
+        17.3659,
+        22.8339
+      ],
+      "size_reduction_percent": 0.0,
+      "p95_speedup": 1.0,
+      "median_speedup": 1.0,
+      "p95_speedup_block_resampling_95_interval": [
+        1.0,
+        1.0
+      ]
+    },
+    "A": {
+      "model_id": "A",
+      "size_bytes": 11232509,
+      "median_latency_ms": 19.4148,
+      "p95_latency_ms": 30.866259999999997,
+      "blocks": [
+        {
+          "block_id": 1,
+          "median_latency_ms": 20.732999999999997,
+          "p95_latency_ms": 41.47639
+        },
+        {
+          "block_id": 2,
+          "median_latency_ms": 18.7273,
+          "p95_latency_ms": 25.7061
+        },
+        {
+          "block_id": 3,
+          "median_latency_ms": 17.65755,
+          "p95_latency_ms": 26.42354
+        },
+        {
+          "block_id": 4,
+          "median_latency_ms": 17.60445,
+          "p95_latency_ms": 29.26514
+        },
+        {
+          "block_id": 5,
+          "median_latency_ms": 17.71555,
+          "p95_latency_ms": 25.338829999999998
+        },
+        {
+          "block_id": 6,
+          "median_latency_ms": 17.72335,
+          "p95_latency_ms": 24.74447
+        },
+        {
+          "block_id": 7,
+          "median_latency_ms": 23.568649999999998,
+          "p95_latency_ms": 29.666579999999996
+        },
+        {
+          "block_id": 8,
+          "median_latency_ms": 23.84015,
+          "p95_latency_ms": 32.43982
+        },
+        {
+          "block_id": 9,
+          "median_latency_ms": 19.25705,
+          "p95_latency_ms": 31.98916
+        },
+        {
+          "block_id": 10,
+          "median_latency_ms": 23.849249999999998,
+          "p95_latency_ms": 29.552224999999993
+        }
+      ],
+      "block_median_std_ms": 2.7200819036075607,
+      "block_p95_std_ms": 4.9653239205024295,
+      "median_block_resampling_95_interval_ms": [
+        18.2143,
+        22.584527499999997
+      ],
+      "p95_block_resampling_95_interval_ms": [
+        27.463221250000004,
+        36.7416
+      ],
+      "size_reduction_percent": 74.85848803846943,
+      "p95_speedup": 0.6701163341460871,
+      "median_speedup": 0.5497584317118899,
+      "p95_speedup_block_resampling_95_interval": [
+        0.528822549318744,
+        0.7827993204673223
+      ]
+    },
+    "B": {
+      "model_id": "B",
+      "size_bytes": 11295576,
+      "median_latency_ms": 21.01735,
+      "p95_latency_ms": 33.766985,
+      "blocks": [
+        {
+          "block_id": 1,
+          "median_latency_ms": 26.93575,
+          "p95_latency_ms": 54.599585
+        },
+        {
+          "block_id": 2,
+          "median_latency_ms": 19.132399999999997,
+          "p95_latency_ms": 30.475375
+        },
+        {
+          "block_id": 3,
+          "median_latency_ms": 20.98505,
+          "p95_latency_ms": 25.869535
+        },
+        {
+          "block_id": 4,
+          "median_latency_ms": 19.768900000000002,
+          "p95_latency_ms": 30.409139999999994
+        },
+        {
+          "block_id": 5,
+          "median_latency_ms": 19.92025,
+          "p95_latency_ms": 26.075695
+        },
+        {
+          "block_id": 6,
+          "median_latency_ms": 20.2451,
+          "p95_latency_ms": 47.85017999999999
+        },
+        {
+          "block_id": 7,
+          "median_latency_ms": 23.6649,
+          "p95_latency_ms": 28.99713
+        },
+        {
+          "block_id": 8,
+          "median_latency_ms": 20.32795,
+          "p95_latency_ms": 25.228489999999997
+        },
+        {
+          "block_id": 9,
+          "median_latency_ms": 23.0501,
+          "p95_latency_ms": 36.59569
+        },
+        {
+          "block_id": 10,
+          "median_latency_ms": 21.462899999999998,
+          "p95_latency_ms": 27.844669999999997
+        }
+      ],
+      "block_median_std_ms": 2.3787372408953074,
+      "block_p95_std_ms": 10.073699512162515,
+      "median_block_resampling_95_interval_ms": [
+        20.300449999999998,
+        22.30225
+      ],
+      "p95_block_resampling_95_interval_ms": [
+        27.828,
+        44.71438499999998
+      ],
+      "size_reduction_percent": 74.7173263679221,
+      "p95_speedup": 0.6125505430822444,
+      "median_speedup": 0.5078399512783486,
+      "p95_speedup_block_resampling_95_interval": [
+        0.4089949485919951,
+        0.7814476386036961
+      ]
+    },
+    "C": {
+      "model_id": "C",
+      "size_bytes": 13238686,
+      "median_latency_ms": 18.55795,
+      "p95_latency_ms": 25.032474999999994,
+      "blocks": [
+        {
+          "block_id": 1,
+          "median_latency_ms": 5.4765,
+          "p95_latency_ms": 6.699109999999999
+        },
+        {
+          "block_id": 2,
+          "median_latency_ms": 18.34465,
+          "p95_latency_ms": 25.31653
+        },
+        {
+          "block_id": 3,
+          "median_latency_ms": 18.350900000000003,
+          "p95_latency_ms": 24.298935
+        },
+        {
+          "block_id": 4,
+          "median_latency_ms": 18.40965,
+          "p95_latency_ms": 23.681465
+        },
+        {
+          "block_id": 5,
+          "median_latency_ms": 18.91785,
+          "p95_latency_ms": 24.068629999999995
+        },
+        {
+          "block_id": 6,
+          "median_latency_ms": 18.127699999999997,
+          "p95_latency_ms": 21.143289999999993
+        },
+        {
+          "block_id": 7,
+          "median_latency_ms": 18.9539,
+          "p95_latency_ms": 35.548889999999986
+        },
+        {
+          "block_id": 8,
+          "median_latency_ms": 20.789900000000003,
+          "p95_latency_ms": 24.58899
+        },
+        {
+          "block_id": 9,
+          "median_latency_ms": 17.5622,
+          "p95_latency_ms": 20.715479999999996
+        },
+        {
+          "block_id": 10,
+          "median_latency_ms": 21.48865,
+          "p95_latency_ms": 24.827795
+        }
+      ],
+      "block_median_std_ms": 4.4457479140685034,
+      "block_p95_std_ms": 7.041990232493085,
+      "median_block_resampling_95_interval_ms": [
+        17.2699,
+        20.120649999999998
+      ],
+      "p95_block_resampling_95_interval_ms": [
+        23.534459999999996,
+        27.1068
+      ],
+      "size_reduction_percent": 70.36810009019825,
+      "p95_speedup": 0.8262860544153147,
+      "median_speedup": 0.5751416508827752,
+      "p95_speedup_block_resampling_95_interval": [
+        0.722912882504331,
+        0.8933550638119842
+      ]
+    }
+  },
+  "benchmark_module_sha256": "7d8c594a70c360699cf3bcfd123ac0cff3b3b518f453e3f13eeb966b716f88f3",
+  "timed_inferences_sha256": "0d337914d97514e7d8418a93ecd3a1e672707ea8ac452c4812a9b04748903d75"
+}

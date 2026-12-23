@@ -1,0 +1,32 @@
+{
+  "protocol_version": "2.1",
+  "seed": 20261218,
+  "opset": 17,
+  "batch_size": 1,
+  "input_name": "image",
+  "output_name": "probability",
+  "parity_absolute_probability_tolerance": 0.00001,
+  "parity_subsets": ["monitor", "threshold"],
+  "calibration_subset": "fit",
+  "calibration_per_class": 128,
+  "calibration_method": "MinMax",
+  "quant_format": "QDQ",
+  "activation_type": "QInt8",
+  "weight_type": "QInt8",
+  "candidates": {
+    "A": {"per_channel": false, "operator_types": ["Conv", "Gemm", "MatMul"], "restriction": null},
+    "B": {"per_channel": true, "operator_types": ["Conv", "Gemm", "MatMul"], "restriction": null},
+    "C": {"per_channel": false, "operator_types": ["Conv"], "restriction": "layer3_and_layer4"}
+  },
+  "intra_op_threads": 4,
+  "inter_op_threads": 1,
+  "execution_mode": "sequential",
+  "graph_optimization": "all",
+  "idle_thread_spinning": false,
+  "benchmark_blocks": 10,
+  "benchmark_runs_per_block": 100,
+  "benchmark_warmups": 30,
+  "benchmark_subset": "monitor",
+  "benchmark_block_bootstrap_resamples": 10000,
+  "benefit_policy": {"min_size_reduction": 0.2, "min_p95_reduction": 0.1, "max_objective_worsening": 0.05, "min_stable_blocks": 8, "latency_tolerance": 0.05}
+}

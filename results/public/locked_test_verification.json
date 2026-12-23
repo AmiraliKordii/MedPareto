@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verified_utc": "2026-12-23T10:34:03.192754+00:00",
+  "plan_file_hashes_verified": 45,
+  "stored_test_scores_verified": 624,
+  "official_and_integrity_descriptive_metrics_recomputed": true,
+  "bounds_recomputed": true,
+  "test_inference_reexecuted": false,
+  "selection_reopened": false,
+  "selection_recommendation_retained": "reference"
+}

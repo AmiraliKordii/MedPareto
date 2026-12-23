@@ -1,0 +1,8 @@
+include CHANGELOG.md
+include requirements-lock.txt requirements-medical-lock.txt requirements-onnx-lock.txt
+recursive-include docs *.md
+recursive-include tests test_*.py
+recursive-include experiments *.py
+include configs/wp3_scenarios.json configs/wp4_reference.json configs/wp5_onnx.json
+recursive-include results/public *.json *.md
+global-exclude *.pyc *.pyo

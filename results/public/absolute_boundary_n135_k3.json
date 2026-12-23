@@ -1,0 +1,2142 @@
+{
+  "methods": {
+    "primary": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 62,
+          "n": 10000,
+          "estimate": 0.0062,
+          "ci95": [
+            0.004756711314270564,
+            0.007941166721501865
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "oracle_agreement": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "joint_abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "power:C": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": false
+    },
+    "point_estimate": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 4308,
+          "n": 10000,
+          "estimate": 0.4308,
+          "ci95": [
+            0.42106582855987434,
+            0.44057449597178117
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 7348,
+          "n": 10000,
+          "estimate": 0.7348,
+          "ci95": [
+            0.7260303766523565,
+            0.7434326872134198
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 4308,
+          "n": 10000,
+          "estimate": 0.4308,
+          "ci95": [
+            0.42106582855987434,
+            0.44057449597178117
+          ]
+        },
+        "abstention": {
+          "count": 5692,
+          "n": 10000,
+          "estimate": 0.5692,
+          "ci95": [
+            0.5594255040282188,
+            0.5789341714401256
+          ]
+        },
+        "oracle_agreement": {
+          "count": 5692,
+          "n": 10000,
+          "estimate": 0.5692,
+          "ci95": [
+            0.5594255040282188,
+            0.5789341714401256
+          ]
+        },
+        "joint_abstention": {
+          "count": 5692,
+          "n": 10000,
+          "estimate": 0.5692,
+          "ci95": [
+            0.5594255040282188,
+            0.5789341714401256
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 4559,
+          "n": 10000,
+          "estimate": 0.4559,
+          "ci95": [
+            0.4461024115736238,
+            0.465723285576999
+          ]
+        },
+        "power:C": {
+          "count": 4559,
+          "n": 10000,
+          "estimate": 0.4559,
+          "ci95": [
+            0.4461024115736238,
+            0.465723285576999
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": true
+    },
+    "hoeffding": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 62,
+          "n": 10000,
+          "estimate": 0.0062,
+          "ci95": [
+            0.004756711314270564,
+            0.007941166721501865
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "oracle_agreement": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "joint_abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "power:C": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": false
+    },
+    "primary_bonferroni": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 62,
+          "n": 10000,
+          "estimate": 0.0062,
+          "ci95": [
+            0.004756711314270564,
+            0.007941166721501865
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 2,
+          "n": 10000,
+          "estimate": 0.0002,
+          "ci95": [
+            2.4221845640429847e-05,
+            0.0007222800577237342
+          ]
+        },
+        "abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "oracle_agreement": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "joint_abstention": {
+          "count": 9998,
+          "n": 10000,
+          "estimate": 0.9998,
+          "ci95": [
+            0.9992777199422761,
+            0.9999757781543596
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "power:C": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": false
+    },
+    "bootstrap_999": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 62,
+          "n": 10000,
+          "estimate": 0.0062,
+          "ci95": [
+            0.004756711314270564,
+            0.007941166721501865
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "abstention": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "oracle_agreement": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "joint_abstention": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "power:C": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": false
+    },
+    "bootstrap_9999": {
+      "rates": {
+        "false_acceptance_fwer": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "false_rejection_fwer": {
+          "count": 62,
+          "n": 10000,
+          "estimate": 0.0062,
+          "ci95": [
+            0.004756711314270564,
+            0.007941166721501865
+          ]
+        },
+        "valid_selection": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "invalid_selection": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "abstention": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "oracle_agreement": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "joint_abstention": {
+          "count": 9995,
+          "n": 10000,
+          "estimate": 0.9995,
+          "ci95": [
+            0.9988335557909334,
+            0.9998376320658011
+          ]
+        },
+        "conflict": {
+          "count": 0,
+          "n": 10000,
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0003688199146187622
+          ]
+        },
+        "any_eligible_candidate_accepted": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        },
+        "power:C": {
+          "count": 5,
+          "n": 10000,
+          "estimate": 0.0005,
+          "ci95": [
+            0.0001623679341988426,
+            0.001166444209066586
+          ]
+        }
+      },
+      "conditional_regret": {
+        "size_regret_bytes": {
+          "n": 0,
+          "mean": null
+        },
+        "p95_regret_ms": {
+          "n": 0,
+          "mean": null
+        }
+      },
+      "false_acceptance_lower_ci_exceeds_alpha": false
+    }
+  },
+  "paired_differences": [
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": -0.7286,
+      "left_only": 0,
+      "right_only": 7286,
+      "mcse": 0.004447041895255971
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.4559,
+      "left_only": 0,
+      "right_only": 4559,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "primary",
+      "right": "point_estimate",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.4559,
+      "left_only": 0,
+      "right_only": 4559,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "hoeffding",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "primary_bonferroni",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary",
+      "right": "bootstrap_9999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.7286,
+      "left_only": 7286,
+      "right_only": 0,
+      "mcse": 0.004447041895255971
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.4559,
+      "left_only": 4559,
+      "right_only": 0,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "point_estimate",
+      "right": "hoeffding",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.4559,
+      "left_only": 4559,
+      "right_only": 0,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.7286,
+      "left_only": 7286,
+      "right_only": 0,
+      "mcse": 0.004447041895255971
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.4306,
+      "left_only": 4306,
+      "right_only": 0,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": -0.4306,
+      "left_only": 0,
+      "right_only": 4306,
+      "mcse": 0.004951849763634612
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.4559,
+      "left_only": 4559,
+      "right_only": 0,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "point_estimate",
+      "right": "primary_bonferroni",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.4559,
+      "left_only": 4559,
+      "right_only": 0,
+      "mcse": 0.004980762973679836
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.4303,
+      "left_only": 4303,
+      "right_only": 0,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.7286,
+      "left_only": 7286,
+      "right_only": 0,
+      "mcse": 0.004447041895255971
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.4303,
+      "left_only": 4303,
+      "right_only": 0,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.4554,
+      "left_only": 4554,
+      "right_only": 0,
+      "mcse": 0.004980317696335811
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.4554,
+      "left_only": 4554,
+      "right_only": 0,
+      "mcse": 0.004980317696335811
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.4303,
+      "left_only": 4303,
+      "right_only": 0,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.7286,
+      "left_only": 7286,
+      "right_only": 0,
+      "mcse": 0.004447041895255971
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.4303,
+      "left_only": 4303,
+      "right_only": 0,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": -0.4303,
+      "left_only": 0,
+      "right_only": 4303,
+      "mcse": 0.004951428345868133
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.4554,
+      "left_only": 4554,
+      "right_only": 0,
+      "mcse": 0.004980317696335811
+    },
+    {
+      "left": "point_estimate",
+      "right": "bootstrap_9999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.4554,
+      "left_only": 4554,
+      "right_only": 0,
+      "mcse": 0.004980317696335811
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "primary_bonferroni",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "hoeffding",
+      "right": "bootstrap_9999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": -0.0003,
+      "left_only": 0,
+      "right_only": 3,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0003,
+      "left_only": 3,
+      "right_only": 0,
+      "mcse": 0.00017318775765030273
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "primary_bonferroni",
+      "right": "bootstrap_9999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": -0.0005,
+      "left_only": 0,
+      "right_only": 5,
+      "mcse": 0.0002235620674439204
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "false_acceptance_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "false_rejection_fwer",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "valid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "invalid_selection",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "oracle_agreement",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "joint_abstention",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "conflict",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "any_eligible_candidate_accepted",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    },
+    {
+      "left": "bootstrap_999",
+      "right": "bootstrap_9999",
+      "metric": "power:C",
+      "n": 10000,
+      "difference": 0.0,
+      "left_only": 0,
+      "right_only": 0,
+      "mcse": 0.0
+    }
+  ],
+  "scenario_id": "absolute_boundary_n135_k3",
+  "replicates": 10000,
+  "config_fingerprint": "555043251a38cc4857beacd005c3d82fa1fdc2d96240cf5b0b8c7a7f0f82d840",
+  "oracle_selected": null,
+  "software_verification_only": false,
+  "manifest_sha256": "ba00863efec9ac30dd8ee3ea7a710cc1fb1885fffbbef5ba45c857684f1a694b"
+}

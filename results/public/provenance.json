@@ -1,0 +1,96 @@
+{
+  "protocol_version": "2.1",
+  "records": [
+    {
+      "file": "absolute_boundary_n135_k3.json",
+      "source": "results/wp3_locked_v1/absolute_boundary_n135_k3.json",
+      "source_sha256": "9000bf3f854b84ff45e3b08b60229f5faea1e6c50ec33b182218dcaef34788f1",
+      "public_sha256": "9000bf3f854b84ff45e3b08b60229f5faea1e6c50ec33b182218dcaef34788f1",
+      "copied_exactly": true
+    },
+    {
+      "file": "all_valid_n500_k5.json",
+      "source": "results/wp3_locked_v1/all_valid_n500_k5.json",
+      "source_sha256": "18bac1ee2fea0f8a3b690dad13aa4f511d423538c56b981b3056640d87c5465f",
+      "public_sha256": "18bac1ee2fea0f8a3b690dad13aa4f511d423538c56b981b3056640d87c5465f",
+      "copied_exactly": true
+    },
+    {
+      "file": "four_boundaries_n250_k3.json",
+      "source": "results/wp3_locked_v1/four_boundaries_n250_k3.json",
+      "source_sha256": "e34a55b3b2ae41a53c9e67fd1fc924c4f8af4276cb3ea5d4edd82e87de2bd1d0",
+      "public_sha256": "e34a55b3b2ae41a53c9e67fd1fc924c4f8af4276cb3ea5d4edd82e87de2bd1d0",
+      "copied_exactly": true
+    },
+    {
+      "file": "high_performance_n1000_k3.json",
+      "source": "results/wp3_locked_v1/high_performance_n1000_k3.json",
+      "source_sha256": "d310338b993bfb71af2a471d714538ba6a3d445c486af56efb0bc2a4b3e416c9",
+      "public_sha256": "d310338b993bfb71af2a471d714538ba6a3d445c486af56efb0bc2a4b3e416c9",
+      "copied_exactly": true
+    },
+    {
+      "file": "relative_boundary_n50_k3.json",
+      "source": "results/wp3_locked_v1/relative_boundary_n50_k3.json",
+      "source_sha256": "dcb13b19373fd4989bd5d6852ffd3f610549b9c8244989241ad0485586ea637b",
+      "public_sha256": "dcb13b19373fd4989bd5d6852ffd3f610549b9c8244989241ad0485586ea637b",
+      "copied_exactly": true
+    },
+    {
+      "file": "weak_reference_n135_405_k5.json",
+      "source": "results/wp3_locked_v1/weak_reference_n135_405_k5.json",
+      "source_sha256": "7e6e2690f2773bc705dc7e453c7074607ace31795a9afba551dfac093ccd2208",
+      "public_sha256": "7e6e2690f2773bc705dc7e453c7074607ace31795a9afba551dfac093ccd2208",
+      "copied_exactly": true
+    },
+    {
+      "file": "simulation_verification.json",
+      "source": "results/wp3_locked_v1/verification.json",
+      "source_sha256": "5f6b563bc4a29905fa0dbaa264043f7f6538b255260dd311ae1c877f71f635fb",
+      "public_sha256": "5f6b563bc4a29905fa0dbaa264043f7f6538b255260dd311ae1c877f71f635fb",
+      "copied_exactly": true
+    },
+    {
+      "file": "selection_result.json",
+      "source": "results/wp5_selection_v1/selection_result.json",
+      "source_sha256": "8dfc262d5dc3545687fbf1d7edd10068aa009e71c4af7b24c6beda43e15b2ce7",
+      "public_sha256": "8dfc262d5dc3545687fbf1d7edd10068aa009e71c4af7b24c6beda43e15b2ce7",
+      "copied_exactly": true
+    },
+    {
+      "file": "selection_verification.json",
+      "source": "results/wp5_selection_v1/selection_verification.json",
+      "source_sha256": "cf35993ac6acd985b081bfef500868d92e9fb14df53d1e3727b1a71051038ee5",
+      "public_sha256": "cf35993ac6acd985b081bfef500868d92e9fb14df53d1e3727b1a71051038ee5",
+      "copied_exactly": true
+    },
+    {
+      "file": "benchmark_verification.json",
+      "source": "results/wp5_benchmark_v1/verification.json",
+      "source_sha256": "7434dd5c894bda5307e70137f2da9c5e4aa8f78d746a5579e5cd2ee0568a0c26",
+      "public_sha256": "7434dd5c894bda5307e70137f2da9c5e4aa8f78d746a5579e5cd2ee0568a0c26",
+      "copied_exactly": true
+    },
+    {
+      "file": "locked_test_result.json",
+      "source": "results/wp5_locked_test_v1/test_result.json",
+      "source_sha256": "28de72fde0335cae7b920e2f6e97b72f0c3cb2259e19859c3e35927d00addc06",
+      "public_sha256": "28de72fde0335cae7b920e2f6e97b72f0c3cb2259e19859c3e35927d00addc06",
+      "copied_exactly": true
+    },
+    {
+      "file": "locked_test_verification.json",
+      "source": "results/wp5_locked_test_v1/test_verification.json",
+      "source_sha256": "a2f395d823fb6c48d90186a7fd98e39aef853df6bf8af16a2251f05fbce08e58",
+      "public_sha256": "a2f395d823fb6c48d90186a7fd98e39aef853df6bf8af16a2251f05fbce08e58",
+      "copied_exactly": true
+    },
+    {
+      "file": "benchmark_summary.json",
+      "source": "results/wp5_benchmark_v1/benchmark.json",
+      "source_sha256": "bcaee5c90cce5837af4f58d2b6c5ed44d9e731d7fabc0402ce5b801f43f770e6",
+      "public_sha256": "27f907ca975e1349d1a75310eb870c80afdcf58d73b863b8469cfa14beb405ac",
+      "copied_exactly": false
+    }
+  ]
+}

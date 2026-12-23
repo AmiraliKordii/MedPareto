@@ -1,0 +1,43 @@
+{
+  "plan_sha256": "c821b1d8abd39cb28b1cbc9213837f4058ede4847644c476fc0bc40b214922e2",
+  "selected_model": "reference",
+  "analysis_designation": "image-level exploratory under working independence",
+  "threshold": 0.8463851809501648,
+  "official_full_descriptive": {
+    "n": 624,
+    "status": "descriptive",
+    "confusion": {
+      "tp": 380,
+      "fn": 10,
+      "tn": 179,
+      "fp": 55
+    },
+    "sensitivity": 0.9743589743589743,
+    "specificity": 0.7649572649572649,
+    "accuracy": 0.8958333333333334,
+    "auroc": 0.9504383081306158,
+    "false_negative_rate": 0.02564102564102564
+  },
+  "exact_duplicate_integrity_sensitivity": {
+    "n": 621,
+    "status": "descriptive",
+    "confusion": {
+      "tp": 377,
+      "fn": 10,
+      "tn": 179,
+      "fp": 55
+    },
+    "sensitivity": 0.9741602067183462,
+    "specificity": 0.7649572649572649,
+    "accuracy": 0.895330112721417,
+    "auroc": 0.9502418339627642,
+    "false_negative_rate": 0.025839793281653745,
+    "sensitivity_one_sided_95_lower": 0.9565641854381634,
+    "sensitivity_one_sided_95_upper": 0.98591546398095,
+    "specificity_one_sided_95_lower": 0.7148377536776506,
+    "specificity_one_sided_95_upper": 0.8099793827038385
+  },
+  "excluded_exact_duplicate_records": 3,
+  "statistical_replication_claimed": false,
+  "reselection_performed": false
+}

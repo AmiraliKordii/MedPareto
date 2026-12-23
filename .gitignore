@@ -1,0 +1,46 @@
+
+# Local IDE and audit archive
+.vscode/
+.codex/
+.agents/
+.aws/
+MedPareto_WP1_Audit.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv-medical/
+.venv-build/
+.venv-release-test/
+venv/
+
+# Private research data, artifacts and approval records
+data/
+results/*
+!results/public/
+configs/wp5_selection_lock.json
+configs/wp5_locked_test_plan.json
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+release/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+

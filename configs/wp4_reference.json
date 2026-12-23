@@ -1,0 +1,21 @@
+{
+  "protocol_version": "2.1",
+  "architecture": "resnet18_grayscale_single_logit",
+  "initialization": "random_no_pretrained_checkpoint",
+  "image_size": 128,
+  "seed": 20261218,
+  "device": "cpu",
+  "threads": 8,
+  "batch_size": 32,
+  "epochs": 12,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "loss": "BCEWithLogitsLoss with fit-only n_negative/n_positive pos_weight",
+  "preprocessing": "uint8 / 255; standardize by fit-only grayscale population mean and standard deviation",
+  "augmentation": "none",
+  "checkpoint_selection": "highest development monitor AUROC; earliest epoch on ties",
+  "threshold_selection": "development threshold subset; maximize Youden J; ties higher sensitivity then lower probability threshold; positive iff score >= threshold",
+  "deterministic_algorithms": true,
+  "memory_format": "channels_last"
+}

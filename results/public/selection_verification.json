@@ -1,0 +1,98 @@
+{
+  "status": "pass",
+  "verified_utc": "2026-12-23T10:24:49.967443+00:00",
+  "frozen_file_hashes_verified": 40,
+  "selection_units_verified": 2250,
+  "stored_probabilities_verified": 9000,
+  "model_acceptance_hypotheses_verified": 4,
+  "reverse_endpoint_hypotheses_verified": 14,
+  "verified_decision": "Reference fallback",
+  "counts": {
+    "reference": {
+      "absolute_se": {
+        "successes": 1438,
+        "n": 1500,
+        "estimate": 0.9586666666666667
+      },
+      "absolute_sp": {
+        "successes": 725,
+        "n": 750,
+        "estimate": 0.9666666666666667
+      }
+    },
+    "A": {
+      "absolute_se": {
+        "successes": 1435,
+        "n": 1500,
+        "estimate": 0.9566666666666667
+      },
+      "relative_se": {
+        "n": 1500,
+        "x_plus": 1,
+        "x_minus": 4,
+        "delta": -0.002
+      },
+      "absolute_sp": {
+        "successes": 726,
+        "n": 750,
+        "estimate": 0.968
+      },
+      "relative_sp": {
+        "n": 750,
+        "x_plus": 1,
+        "x_minus": 0,
+        "delta": 0.0013333333333333333
+      }
+    },
+    "B": {
+      "absolute_se": {
+        "successes": 1431,
+        "n": 1500,
+        "estimate": 0.954
+      },
+      "relative_se": {
+        "n": 1500,
+        "x_plus": 0,
+        "x_minus": 7,
+        "delta": -0.004666666666666667
+      },
+      "absolute_sp": {
+        "successes": 725,
+        "n": 750,
+        "estimate": 0.9666666666666667
+      },
+      "relative_sp": {
+        "n": 750,
+        "x_plus": 0,
+        "x_minus": 0,
+        "delta": 0.0
+      }
+    },
+    "C": {
+      "absolute_se": {
+        "successes": 1437,
+        "n": 1500,
+        "estimate": 0.958
+      },
+      "relative_se": {
+        "n": 1500,
+        "x_plus": 0,
+        "x_minus": 1,
+        "delta": -0.0006666666666666666
+      },
+      "absolute_sp": {
+        "successes": 726,
+        "n": 750,
+        "estimate": 0.968
+      },
+      "relative_sp": {
+        "n": 750,
+        "x_plus": 1,
+        "x_minus": 0,
+        "delta": 0.0013333333333333333
+      }
+    }
+  },
+  "test_arrays_decoded": false,
+  "inference_reexecuted": false
+}
